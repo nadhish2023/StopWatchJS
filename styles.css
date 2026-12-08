@@ -1,0 +1,66 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #c3c3c3;
+}
+
+h1{
+    margin: 0;
+}
+
+#container{
+    border: 5px solid black;
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 500px;
+}
+
+#myHead{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#myBody{
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+#timeDisplay{
+    font-size: 2.5rem;
+    color: rgb(217, 0, 0);
+    background-color: white;
+    padding: 10px;
+    border: 2px solid black;
+}
+
+#timeControl{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+}
+
+#timeControl button{
+    font-size: large;
+    font-weight: bold;
+    height: 3rem;
+    border-radius: 10%;
+    width: 30%;
+}
+
+#stopBtn:hover{
+    background-color: #d69393;
+}
+
+#startBtn:hover, #resetBtn:hover{
+    background-color: #9ad693;
+}
